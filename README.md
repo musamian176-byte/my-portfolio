@@ -1,2 +1,1 @@
-# my-portfolio
-My portfolio website with projects and resume
+portfolio, web-development, python
